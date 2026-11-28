@@ -22,7 +22,7 @@
       "id": "tafs",
       "name": "tafs service",
       "description": "What the tafs app and your tafs run on.",
-      "check": { "urlSecret": "TAFS_CHECK_URL", "path": "/v1/home", "expect": 401 }
+      "check": { "url": "https://cloud.tafs.kiff.dev", "path": "/v1/home", "expect": 401 }
     }
   ]
 }

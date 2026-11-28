@@ -20,7 +20,7 @@ deny=(
 	"email address|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}"
 )
 # Public names that match the patterns above, as whole matches.
-allow='(api|mcp|planque|status)\.kiff\.dev|6571984\+gabosarmiento@users\.noreply\.github\.com|41898282\+github-actions\[bot\]@users\.noreply\.github\.com'
+allow='(api|mcp|planque|status|cloud\.tafs)\.kiff\.dev|6571984\+gabosarmiento@users\.noreply\.github\.com|41898282\+github-actions\[bot\]@users\.noreply\.github\.com'
 
 failed=0
 for rule in "${deny[@]}"; do
